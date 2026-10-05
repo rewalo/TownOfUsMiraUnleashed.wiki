@@ -2,9 +2,9 @@
 
 ![Charlatan](assets/RoleHeaders/Charlatan.png)
 
-- **Team:** Impostor
-- **Alignment:** Impostor Support
-- **Colour:** Impostor red
+*   **Team:** Impostor
+*   **Alignment:** Impostor Support
+*   **Colour:** Impostor red
 
 ## Overview
 
@@ -31,5 +31,5 @@ The Charlatan is an Impostor Support role that manipulates body reports. Deceive
 
 ## Interactions & notes
 
-- Conceal is a channel: moving out of range, dying, a meeting starting, or the body disappearing cancels it and refunds the use.
-- A concealed body is made harder to spot (reduced alpha) and can only be reported from a shorter range.
+*   Conceal is a channel: moving out of range, dying, a meeting starting, or the body disappearing cancels it and refunds the use.
+*   A concealed body is made harder to spot (reduced alpha) and can only be reported from a shorter range.

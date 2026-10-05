@@ -2,7 +2,7 @@
 
 ![Clueless](assets/ModifierHeaders/Clueless.png)
 
-- **Type:** Universal modifier
+*   **Type:** Universal modifier
 
 ## Overview
 
@@ -18,5 +18,5 @@ You cannot see your task list, task markers, or task locations on the map. Tasks
 
 ## Interactions & notes
 
-- Chance and censor type are only visible when the amount is above 0.
-- Censor type controls how hidden task text is rendered.
+*   Chance and censor type are only visible when the amount is above 0.
+*   Censor type controls how hidden task text is rendered.

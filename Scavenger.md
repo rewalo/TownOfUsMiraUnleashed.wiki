@@ -2,9 +2,9 @@
 
 ![Scavenger](assets/RoleHeaders/Scavenger.png)
 
-- **Team:** Neutral
-- **Alignment:** Neutral Evil
-- **Colour:** #8B4513 — always, even with "Use Crewmate Team Color" enabled
+*   **Team:** Neutral
+*   **Alignment:** Neutral Evil
+*   **Colour:** #8B4513 — always, even with "Use Crewmate Team Color" enabled
 
 ## Overview
 
@@ -33,5 +33,5 @@ The Scavenger is a Neutral Evil role whose goal is to eat a set amount of dead b
 
 ## Interactions & notes
 
-- **Cannot Spawn With Janitor** is new in 2.0.0 — when enabled, Scavenger will not roll in games where the Janitor is enabled (they compete for the same bodies).
-- In 2.0.0 the Scavenger is a normal role roll; the old "spawn only when first roles die" behavior was removed because it prevented Scavenger from spawning at all.
+*   **Cannot Spawn With Janitor** is new in 2.0.0 — when enabled, Scavenger will not roll in games where the Janitor is enabled (they compete for the same bodies).
+*   In 2.0.0 the Scavenger is a normal role roll; the old "spawn only when first roles die" behavior was removed because it prevented Scavenger from spawning at all.

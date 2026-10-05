@@ -2,7 +2,7 @@
 
 ![Spiteful](assets/ModifierHeaders/Spiteful.png)
 
-- **Type:** Universal modifier
+*   **Type:** Universal modifier
 
 ## Overview
 
@@ -21,6 +21,6 @@ When you are voted out, everyone who voted for you receives a negative effect (l
 
 ## Interactions & notes
 
-- Voters are tracked when the Spiteful player is exiled; each voter gets one effect modifier and a notification naming the punishment.
-- Lower Vision reduces the light radius, Slowness scales the visual speed, and Increased Cooldowns multiplies all ability button cooldowns by the configured impact.
-- Effects never stack — a player already affected is not given a second modifier.
+*   Voters are tracked when the Spiteful player is exiled; each voter gets one effect modifier and a notification naming the punishment.
+*   Lower Vision reduces the light radius, Slowness scales the visual speed, and Increased Cooldowns multiplies all ability button cooldowns by the configured impact.
+*   Effects never stack — a player already affected is not given a second modifier.

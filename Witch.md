@@ -2,9 +2,9 @@
 
 ![Witch](assets/RoleHeaders/Witch.png)
 
-- **Team:** Impostor
-- **Alignment:** Impostor Killing
-- **Colour:** Impostor red
+*   **Team:** Impostor
+*   **Alignment:** Impostor Killing
+*   **Colour:** Impostor red
 
 ## Overview
 
@@ -29,6 +29,6 @@ The Witch is an Impostor Killing role that can cast spells on other players. Spe
 
 ## Interactions & notes
 
-- The Witch also has a standard kill button.
-- Spellbound players are announced in chat at the meeting ("has been cursed!").
-- Spellbound players die at the end of the meeting, the same way as a meeting kill. Modifiers that react to being killed on the map (Bait, Frosty, Aftermath, etc.) are not triggered.
+*   The Witch also has a standard kill button.
+*   Spellbound players are announced in chat at the meeting ("has been cursed!").
+*   Spellbound players die at the end of the meeting, the same way as a meeting kill. Modifiers that react to being killed on the map (Bait, Frosty, Aftermath, etc.) are not triggered.

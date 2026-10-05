@@ -2,9 +2,9 @@
 
 ![Mirage](assets/RoleHeaders/Mirage.png)
 
-- **Team:** Crewmate
-- **Alignment:** Crewmate Support
-- **Colour:** #DEA85E (crewmate blue when "Use Crewmate Team Color" is on)
+*   **Team:** Crewmate
+*   **Alignment:** Crewmate Support
+*   **Colour:** #DEA85E (crewmate blue when "Use Crewmate Team Color" is on)
 
 ## Overview
 
@@ -30,5 +30,5 @@ The Mirage is a Crewmate Support role that can place a decoy with the appearance
 
 ## Interactions & notes
 
-- Mirage cannot be guessed while the placed decoy has the Mirage's own appearance (choose the "Mirage" decoy type for this protection).
-- When the decoy is triggered, the Mirage gets an arrow to the configured target (the interactor or the Mirage themselves).
+*   Mirage cannot be guessed while the placed decoy has the Mirage's own appearance (choose the "Mirage" decoy type for this protection).
+*   When the decoy is triggered, the Mirage gets an arrow to the configured target (the interactor or the Mirage themselves).

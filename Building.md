@@ -2,8 +2,8 @@
 
 ## Requirements
 
-- .NET 10 SDK (the `global.json` pins `10.0.401` with `latestFeature` roll-forward)
-- Windows (the build references the Steam Among Us interop package)
+*   .NET 10 SDK (the `global.json` pins `10.0.401` with `latestFeature` roll-forward)
+*   Windows (the build references the Steam Among Us interop package)
 
 ## Steps
 

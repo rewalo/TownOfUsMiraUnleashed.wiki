@@ -2,9 +2,9 @@
 
 ![Lawyer](assets/RoleHeaders/Lawyer.png)
 
-- **Team:** Neutral
-- **Alignment:** Neutral Benign
-- **Colour:** TOU Lawyer colour
+*   **Team:** Neutral
+*   **Alignment:** Neutral Benign
+*   **Colour:** TOU Lawyer colour
 
 ## Overview
 
@@ -33,9 +33,10 @@ The Lawyer is a Neutral Benign role that wins by keeping their assigned client f
 
 ## Interactions & notes
 
-- A lawyer (§) marker appears next to your client on the name plate, and a lawyer–client pair shows the marker on the end-game summary.
-- Lawyer and client share a private team chat when the option is enabled; dead players can read it when "The Dead Know" is on.
-- With **Win With Client**, the Lawyer wins whenever the client wins. With **Steal Win**, a living Lawyer + living Client at game end steal the win outright; the Lawyer can also end the game when only Lawyer + Client remain, or when a final-3 includes the duo without other killers.
-- An Amnesiac who remembers a dead Lawyer inherits the remembered Lawyer's client.
-- If the client dies (or is voted out without the voted-out option), the Lawyer either dies or becomes the configured role.
-- Objections cannot be used in the last 20 seconds of voting.
+*   A lawyer (§) marker appears next to your client on the name plate, and a lawyer–client pair shows the marker on the end-game summary.
+*   Lawyer and client share a private team chat when the option is enabled; dead players can read it when "The Dead Know" is on.
+*   With **Win With Client**, the Lawyer wins whenever the client wins. With **Steal Win**, a living Lawyer + living Client at game end steal the win outright; the Lawyer can also end the game when only Lawyer + Client remain, or when a final-3 includes the duo without other killers.
+*   An Amnesiac who remembers a dead Lawyer inherits the remembered Lawyer's client.
+*   If the client dies (or is voted out without the voted-out option), the Lawyer either dies or becomes the configured role.
+*   Objections cannot be used in the last 20 seconds of voting.
+*   With [Perfect Comms](Voice-Chat) installed, the Lawyer and client get a private Team Radio channel when Team Radio is on — like the private chat, the client learns who their Lawyer is.

@@ -1,10 +1,10 @@
 # Serial Killer
 
-![Serial Killer](assets/RoleHeaders/Serial Killer.png)
+!\[Serial Killer]\(assets/RoleHeaders/Serial Killer.png)
 
-- **Team:** Neutral
-- **Alignment:** Neutral Killing
-- **Colour:** #3A66C0 — always, even with "Use Crewmate Team Color" enabled
+*   **Team:** Neutral
+*   **Alignment:** Neutral Killing
+*   **Colour:** #3A66C0 — always, even with "Use Crewmate Team Color" enabled
 
 ## Overview
 
@@ -28,6 +28,6 @@ The Serial Killer is a Neutral Killing role whose only objective is to kill ever
 
 ## Interactions & notes
 
-- In **Maniac Mode**, a timer runs between kills; killing resets it and grants the kill cooldown. If the timer expires, the Serial Killer dies.
-- With report disabled, the Serial Killer cannot report bodies.
-- Vent kills remove vent access for the rest of the game.
+*   In **Maniac Mode**, a timer runs between kills; killing resets it and grants the kill cooldown. If the timer expires, the Serial Killer dies.
+*   With report disabled, the Serial Killer cannot report bodies.
+*   Vent kills remove vent access for the rest of the game.

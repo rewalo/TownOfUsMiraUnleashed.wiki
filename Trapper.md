@@ -2,9 +2,9 @@
 
 ![Trapper](assets/RoleHeaders/Trapper.png)
 
-- **Team:** Crewmate
-- **Alignment:** Crewmate Support
-- **Colour:** #A6D1B3 (crewmate blue when "Use Crewmate Team Color" is on)
+*   **Team:** Crewmate
+*   **Alignment:** Crewmate Support
+*   **Colour:** #A6D1B3 (crewmate blue when "Use Crewmate Team Color" is on)
 
 ## Overview
 
@@ -32,6 +32,6 @@ The Trapper is a Crewmate Support role that can place traps on vents. When playe
 
 ## Interactions & notes
 
-- In Mira Unleashed the Trapper sits in the **Crewmate Support** alignment (the old mod incorrectly used Crewmate Investigative).
-- Do not confuse this role with TOU-Mira's own **Trapper** role — while Mira Unleashed is loaded, TOU's Trapper is displayed as **Revealer**.
-- Players trapped in a vent are notified they were caught, and the Trapper is told which room the trap triggered in.
+*   In Mira Unleashed the Trapper sits in the **Crewmate Support** alignment (the old mod incorrectly used Crewmate Investigative).
+*   Do not confuse this role with TOU-Mira's own **Trapper** role — while Mira Unleashed is loaded, TOU's Trapper is displayed as **Revealer**.
+*   Players trapped in a vent are notified they were caught, and the Trapper is told which room the trap triggered in.
